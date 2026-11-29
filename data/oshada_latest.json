@@ -2,283 +2,277 @@
   "packages": [
     {
       "package": "decodify",
-      "week": 36,
-      "month": 130,
-      "all_time": 3970
-    },
-    {
-      "package": "srilanka-lottery",
-      "week": 15,
-      "month": 115,
-      "all_time": 4960
-    },
-    {
-      "package": "cryptodo",
-      "week": 32,
-      "month": 110,
-      "all_time": 21169
-    },
-    {
-      "package": "spiral-cipher",
-      "week": 39,
-      "month": 88,
-      "all_time": 6271
-    },
-    {
-      "package": "encodify",
-      "week": 24,
-      "month": 78,
-      "all_time": 8925
-    },
-    {
-      "package": "microweb",
-      "week": 12,
-      "month": 67,
-      "all_time": 10039
-    },
-    {
-      "package": "esp32-deauth",
-      "week": 13,
-      "month": 61,
-      "all_time": 5860
-    },
-    {
-      "package": "binaural",
-      "week": 16,
-      "month": 52,
-      "all_time": 5715
-    },
-    {
-      "package": "abhidharma",
-      "week": 9,
-      "month": 41,
-      "all_time": 2228
-    },
-    {
-      "package": "flask-waf",
-      "week": 3,
-      "month": 40,
-      "all_time": 13760
-    },
-    {
-      "package": "binencrypt",
-      "week": 2,
-      "month": 37,
-      "all_time": 20282
+      "week": 213,
+      "month": 316,
+      "all_time": 4742
     },
     {
       "package": "Matplot3DEx",
-      "week": 25,
-      "month": 36,
-      "all_time": 3465
+      "week": 64,
+      "month": 164,
+      "all_time": 3634
+    },
+    {
+      "package": "cryptodo",
+      "week": 27,
+      "month": 122,
+      "all_time": 21344
+    },
+    {
+      "package": "abhidharma",
+      "week": 79,
+      "month": 113,
+      "all_time": 2348
+    },
+    {
+      "package": "srilanka-lottery",
+      "week": 10,
+      "month": 95,
+      "all_time": 5123
+    },
+    {
+      "package": "spiral-cipher",
+      "week": 18,
+      "month": 87,
+      "all_time": 6408
+    },
+    {
+      "package": "microweb",
+      "week": 16,
+      "month": 80,
+      "all_time": 10288
+    },
+    {
+      "package": "binaural",
+      "week": 36,
+      "month": 76,
+      "all_time": 5828
+    },
+    {
+      "package": "encodify",
+      "week": 8,
+      "month": 68,
+      "all_time": 9034
+    },
+    {
+      "package": "binencrypt",
+      "week": 36,
+      "month": 64,
+      "all_time": 20430
+    },
+    {
+      "package": "algoisto",
+      "week": 37,
+      "month": 56,
+      "all_time": 8290
+    },
+    {
+      "package": "autosuggest",
+      "week": 31,
+      "month": 50,
+      "all_time": 4841
     },
     {
       "package": "iptracker",
-      "week": 5,
-      "month": 35,
-      "all_time": 8127
-    },
-    {
-      "package": "xxe",
-      "week": 17,
-      "month": 35,
-      "all_time": 6320
-    },
-    {
-      "package": "light-speed",
-      "week": 3,
-      "month": 33,
-      "all_time": 5299
+      "week": 20,
+      "month": 49,
+      "all_time": 8270
     },
     {
       "package": "owl-eye",
-      "week": 7,
-      "month": 33,
-      "all_time": 5635
+      "week": 24,
+      "month": 49,
+      "all_time": 5750
     },
     {
-      "package": "tempinbox",
-      "week": 8,
-      "month": 33,
-      "all_time": 3768
-    },
-    {
-      "package": "flask-firewall",
-      "week": 7,
-      "month": 32,
-      "all_time": 3207
-    },
-    {
-      "package": "slandroid",
-      "week": 4,
-      "month": 32,
-      "all_time": 7018
+      "package": "flask-waf",
+      "week": 14,
+      "month": 48,
+      "all_time": 14007
     },
     {
       "package": "srilanka",
-      "week": 7,
-      "month": 32,
-      "all_time": 3944
+      "week": 9,
+      "month": 47,
+      "all_time": 4034
+    },
+    {
+      "package": "xxe",
+      "week": 14,
+      "month": 45,
+      "all_time": 6416
+    },
+    {
+      "package": "automagicio",
+      "week": 24,
+      "month": 42,
+      "all_time": 2457
+    },
+    {
+      "package": "esp32-deauth",
+      "week": 8,
+      "month": 41,
+      "all_time": 5995
+    },
+    {
+      "package": "catrix",
+      "week": 17,
+      "month": 36,
+      "all_time": 3646
     },
     {
       "package": "google-dorks",
-      "week": 4,
+      "week": 9,
+      "month": 30,
+      "all_time": 1837
+    },
+    {
+      "package": "nonsql",
+      "week": 10,
+      "month": 30,
+      "all_time": 4766
+    },
+    {
+      "package": "slandroid",
+      "week": 6,
       "month": 29,
-      "all_time": 1794
+      "all_time": 7125
+    },
+    {
+      "package": "ChalkCli",
+      "week": 6,
+      "month": 28,
+      "all_time": 5541
+    },
+    {
+      "package": "tempinbox",
+      "week": 6,
+      "month": 28,
+      "all_time": 3826
+    },
+    {
+      "package": "Planet3D",
+      "week": 10,
+      "month": 25,
+      "all_time": 13910
+    },
+    {
+      "package": "gitsnipe",
+      "week": 6,
+      "month": 24,
+      "all_time": 2204
+    },
+    {
+      "package": "flask-firewall",
+      "week": 4,
+      "month": 23,
+      "all_time": 3272
+    },
+    {
+      "package": "light-speed",
+      "week": 6,
+      "month": 23,
+      "all_time": 5411
+    },
+    {
+      "package": "pyramid-math",
+      "week": 10,
+      "month": 23,
+      "all_time": 5156
     },
     {
       "package": "lockix",
       "week": 3,
-      "month": 27,
-      "all_time": 3091
-    },
-    {
-      "package": "Planet3D",
-      "week": 4,
-      "month": 26,
-      "all_time": 13774
-    },
-    {
-      "package": "catrix",
-      "week": 3,
-      "month": 25,
-      "all_time": 3576
-    },
-    {
-      "package": "nonsql",
-      "week": 5,
-      "month": 25,
-      "all_time": 4696
-    },
-    {
-      "package": "pyramid-math",
-      "week": 3,
-      "month": 25,
-      "all_time": 5081
-    },
-    {
-      "package": "ChalkCli",
-      "week": 5,
-      "month": 24,
-      "all_time": 5478
-    },
-    {
-      "package": "gitsnipe",
-      "week": 3,
-      "month": 24,
-      "all_time": 2140
-    },
-    {
-      "package": "automagicio",
-      "week": 4,
-      "month": 21,
-      "all_time": 2405
-    },
-    {
-      "package": "yantra-patterns",
-      "week": 0,
       "month": 20,
-      "all_time": 3189
-    },
-    {
-      "package": "algoisto",
-      "week": 5,
-      "month": 19,
-      "all_time": 8215
-    },
-    {
-      "package": "autosuggest",
-      "week": 5,
-      "month": 19,
-      "all_time": 4764
-    },
-    {
-      "package": "endly",
-      "week": 4,
-      "month": 17,
-      "all_time": 2803
-    },
-    {
-      "package": "lucid-dream",
-      "week": 2,
-      "month": 17,
-      "all_time": 2499
-    },
-    {
-      "package": "helascript",
-      "week": 0,
-      "month": 15,
-      "all_time": 1595
-    },
-    {
-      "package": "safescript",
-      "week": 2,
-      "month": 15,
-      "all_time": 2619
-    },
-    {
-      "package": "sinha",
-      "week": 3,
-      "month": 15,
-      "all_time": 1463
-    },
-    {
-      "package": "GDorks",
-      "week": 1,
-      "month": 14,
-      "all_time": 2525
+      "all_time": 3172
     },
     {
       "package": "sadaa",
-      "week": 1,
-      "month": 14,
-      "all_time": 3140
+      "week": 8,
+      "month": 19,
+      "all_time": 3180
     },
     {
       "package": "krishto",
       "week": 3,
-      "month": 13,
-      "all_time": 12688
+      "month": 18,
+      "all_time": 12720
+    },
+    {
+      "package": "lucid-dream",
+      "week": 3,
+      "month": 18,
+      "all_time": 2547
+    },
+    {
+      "package": "yantra-patterns",
+      "week": 4,
+      "month": 17,
+      "all_time": 3242
+    },
+    {
+      "package": "helascript",
+      "week": 6,
+      "month": 16,
+      "all_time": 1626
+    },
+    {
+      "package": "sinha",
+      "week": 4,
+      "month": 15,
+      "all_time": 1488
     },
     {
       "package": "lanka",
-      "week": 2,
-      "month": 13,
-      "all_time": 1558
+      "week": 5,
+      "month": 14,
+      "all_time": 1587
+    },
+    {
+      "package": "safescript",
+      "week": 5,
+      "month": 14,
+      "all_time": 2650
     },
     {
       "package": "rawana",
-      "week": 0,
+      "week": 6,
       "month": 13,
-      "all_time": 2743
+      "all_time": 2788
+    },
+    {
+      "package": "endly",
+      "week": 3,
+      "month": 12,
+      "all_time": 2857
     },
     {
       "package": "siython",
-      "week": 0,
+      "week": 4,
       "month": 12,
-      "all_time": 1330
+      "all_time": 1356
+    },
+    {
+      "package": "GDorks",
+      "week": 1,
+      "month": 11,
+      "all_time": 2558
     },
     {
       "package": "WebifyPy",
-      "week": 0,
-      "month": 11,
-      "all_time": 5628
-    },
-    {
-      "package": "sinhalax",
       "week": 4,
-      "month": 10,
-      "all_time": 1443
+      "month": 11,
+      "all_time": 5681
     }
   ],
-  "timestamp": 1794716891.659519,
-  "cached_at": "2026-11-15 09:58:11 +0530",
+  "timestamp": 1795929032.827725,
+  "cached_at": "2026-11-29 10:40:32 +0530",
   "summary": {
-    "total_packages": 45,
-    "total_month": 1583,
-    "total_week": 350,
-    "total_all_time": 250199,
+    "total_packages": 44,
+    "total_month": 2121,
+    "total_week": 837,
+    "total_all_time": 253385,
     "top_package": "decodify",
-    "top_month_downloads": 130
+    "top_month_downloads": 316
   }
 }
