@@ -2,8 +2,8 @@ name: Update PyPI Statistics
 
 on:
   schedule:
-    # Every 14 days at 00:00 UTC
-    - cron: '0 0 */14 * *'
+    # Every 20 days at 00:00 UTC
+    - cron: '0 0 */20 * *'
   workflow_dispatch: # Manual trigger
 
 jobs:
